@@ -1,0 +1,12 @@
+{
+  "name": "expense-budget-visualizer",
+  "version": "1.0.0",
+  "description": "Expense & Budget Visualizer — property-based tests",
+  "scripts": {
+    "test:pbt:formatRupiah": "node tests/property/formatRupiah.test.js",
+    "test:pbt:sortTransactions": "node tests/property/sortTransactions.test.js"
+  },
+  "devDependencies": {
+    "fast-check": "3.22.0"
+  }
+}
